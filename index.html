@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Hosted Website</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      color: #172033;
+      background: linear-gradient(135deg, #e0f2fe, #eef2ff);
+    }
+    main {
+      width: min(100%, 620px);
+      padding: 48px 32px;
+      text-align: center;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 18px 50px rgba(30, 64, 175, .12);
+    }
+    h1 { margin-top: 0; font-size: clamp(2rem, 6vw, 3rem); }
+    p { color: #526078; line-height: 1.6; }
+    button {
+      margin-top: 18px;
+      padding: 12px 22px;
+      border: 0;
+      border-radius: 999px;
+      color: white;
+      background: #2563eb;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+    #message { min-height: 26px; color: #2563eb; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Hello, World! 👋</h1>
+    <p>This is a simple static website. I am testing free website hosting using GitHub.</p>
+    <button id="testButton" type="button">Click Me</button>
+    <p id="message" aria-live="polite"></p>
+  </main>
+  <script>
+    document.getElementById("testButton").addEventListener("click", function () {
+      document.getElementById("message").textContent =
+        "Success! Your website JavaScript is working.";
+    });
+  </script>
+</body>
+</html>
